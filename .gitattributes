@@ -1,0 +1,9 @@
+# Windows에서도 GitHub raw 파일과 로컬 파일의 SHA-256 해시가 100% 일치하도록 LF 고정
+*.toml text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.zip binary
+*.mrpack binary

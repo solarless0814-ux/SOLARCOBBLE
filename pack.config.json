@@ -1,0 +1,21 @@
+{
+  "name": "CobblePack",
+  "description": "CobblePack 전용 마인크래프트 1.21.1 (NeoForge) 모드팩",
+  "author": "hanby",
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "serverAddress": "localhost:25565",
+  "autoconnect": false,
+  "ramRecommendedMB": 4096,
+  "ramMinimumMB": 2048,
+  "sourceModsDir": "C:\\Users\\hanby\\AppData\\Roaming\\.minecraft\\mods",
+  "githubRepoUrl": "https://github.com/solarless0814-ux/SOLARCOBBLE",
+  "githubBranch": "main",
+  "extraTrackedDirs": [
+    "config",
+    "resourcepacks",
+    "shaderpacks",
+    "datapacks"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "rss": "",
+  "servers": [
+    {
+      "id": "cobblepack-1.21.1",
+      "name": "CobblePack (1.21.1)",
+      "description": "CobblePack 전용 마인크래프트 1.21.1 (NeoForge) 모드팩",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.1",
+      "javaOptions": {
+        "supported": ">=21.x",
+        "suggestedMajor": 21,
+        "distribution": "TEMURIN",
+        "ram": {
+          "recommended": 4096,
+          "minimum": 2048
+        }
+      },
+      "mainServer": true,
+      "autoconnect": false,
+      "modules": [
+        {
+          "id": "net.neoforged:neoforge:21.1.268:installer",
+          "name": "NeoForge 21.1.268",
+          "type": "ForgeHosted",
+          "artifact": {
+            "size": 6992416,
+            "MD5": "c5cec6c074861701130ce4255474feb2",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar"
+          },
+          "subModules": [
+            {
+              "id": "neoforge-21.1.268",
+              "name": "NeoForge 21.1.268 Manifest",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 21253,
+                "MD5": "6ab74794a23851f18356c32ccb04c242",
+                "url": "https://raw.githubusercontent.com/solarless0814-ux/SOLARCOBBLE/main/neoforge/neoforge-21.1.268.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "modrinth-accessories",
+          "name": "Accessories",
+          "type": "File",
+          "artifact": {
+            "size": 1086553,
+            "MD5": "25da18d7add5afc67ce120c2e7850414",
+            "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/dy9BbDEy/accessories-neoforge-1.1.0-beta.54%2B1.21.1.jar",
+            "path": "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.jar"
+          }
+        },
+        {
+          "id": "modrinth-architectury-api",
+          "name": "Architectury API",
+          "type": "File",
+          "artifact": {
+            "size": 584731,
+            "MD5": "856f166b6a964502078ce9d4a5c76013",
+            "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+            "path": "mods/architectury-13.0.12-neoforge.jar"
+          }
+        },
+        {
+          "id": "custom-cobble-1.0-snapshot",
+          "name": "cobble-1.0-SNAPSHOT",
+          "type": "File",
+          "artifact": {
+            "size": 1957618,
+            "MD5": "0a30e877dfa3c2fc6beb86964f7b1c17",
+            "url": "https://raw.githubusercontent.com/solarless0814-ux/SOLARCOBBLE/main/mods/cobble-1.0-SNAPSHOT.jar",
+            "path": "mods/cobble-1.0-SNAPSHOT.jar"
+          }
+        },
+        {
+          "id": "modrinth-cobblemon",
+          "name": "Cobblemon",
+          "type": "File",
+          "artifact": {
+            "size": 141635727,
+            "MD5": "2f865c2375e12161a066acdc3656b816",
+            "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/xsVHrAsY/Cobblemon-neoforge-1.8.4%2B1.21.1.jar",
+            "path": "mods/Cobblemon-neoforge-1.8.4+1.21.1.jar"
+          }
+        },
+        {
+          "id": "modrinth-iris",
+          "name": "Iris Shaders",
+          "type": "File",
+          "artifact": {
+            "size": 2540723,
+            "MD5": "6b68276a6718656ec476cfac69dfe013",
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+            "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "modrinth-kotlin-for-forge",
+          "name": "Kotlin for Forge",
+          "type": "File",
+          "artifact": {
+            "size": 7364729,
+            "MD5": "4aa3558b0dde2f035fa5288505093e56",
+            "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+            "path": "mods/kotlinforforge-5.13.0-all.jar"
+          }
+        },
+        {
+          "id": "modrinth-cobblemon-mega-showdown",
+          "name": "Cobblemon: Mega Showdown",
+          "type": "File",
+          "artifact": {
+            "size": 20325766,
+            "MD5": "33cb813194a2610b805d2928bafd9cac",
+            "url": "https://cdn.modrinth.com/data/SszvX85I/versions/w1eAR0kY/mega_showdown-neoforge-1.4%2B1.8.4%2B1.21.1-release.jar",
+            "path": "mods/mega_showdown-neoforge-1.4+1.8.4+1.21.1-release.jar"
+          }
+        },
+        {
+          "id": "modrinth-owo-lib",
+          "name": "oωo (owo-lib)",
+          "type": "File",
+          "artifact": {
+            "size": 1223197,
+            "MD5": "7f32dc03afe6f49fe8e08c99c3050d9d",
+            "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+            "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
+          }
+        },
+        {
+          "id": "modrinth-sodium",
+          "name": "Sodium",
+          "type": "File",
+          "artifact": {
+            "size": 1292934,
+            "MD5": "c2bc7287841c29e25ce553baae1700a0",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+            "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "modrinth-xaeros-minimap",
+          "name": "Xaero's Minimap",
+          "type": "File",
+          "artifact": {
+            "size": 2186351,
+            "MD5": "df7a17ba8e9140f9db5a9225a4de2ae6",
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+            "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+          }
+        }
+      ]
+    }
+  ]
+}
