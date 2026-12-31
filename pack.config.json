@@ -17,5 +17,25 @@
     "resourcepacks",
     "shaderpacks",
     "datapacks"
-  ]
+  ],
+  "clientOnlyModPatterns": [
+    "iris",
+    "sodium",
+    "xaero",
+    "oculus",
+    "embeddium",
+    "optifine",
+    "entityculling",
+    "modmenu"
+  ],
+  "serverKeepModPatterns": [
+    "chunky"
+  ],
+  "awsServer": {
+    "enabled": true,
+    "host": "54.180.123.225",
+    "user": "ubuntu",
+    "keyPath": "C:\\Users\\hanby\\Downloads\\sun.pem",
+    "remoteScript": "/opt/cobblemon/sync-server-mods.py"
+  }
 }

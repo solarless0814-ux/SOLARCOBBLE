@@ -1,0 +1,65 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "keepServerOnlyPatterns": [
+    "chunky"
+  ],
+  "mods": [
+    {
+      "name": "Accessories",
+      "filename": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
+      "md5": "25da18d7add5afc67ce120c2e7850414",
+      "size": 1086553,
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/dy9BbDEy/accessories-neoforge-1.1.0-beta.54%2B1.21.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "name": "Architectury API",
+      "filename": "architectury-13.0.12-neoforge.jar",
+      "md5": "856f166b6a964502078ce9d4a5c76013",
+      "size": 584731,
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+      "source": "modrinth"
+    },
+    {
+      "name": "cobble-1.0-SNAPSHOT",
+      "filename": "cobble-1.0-SNAPSHOT.jar",
+      "md5": "0a30e877dfa3c2fc6beb86964f7b1c17",
+      "size": 1957618,
+      "url": "https://raw.githubusercontent.com/solarless0814-ux/SOLARCOBBLE/main/mods/cobble-1.0-SNAPSHOT.jar",
+      "source": "github"
+    },
+    {
+      "name": "Cobblemon",
+      "filename": "Cobblemon-neoforge-1.8.4+1.21.1.jar",
+      "md5": "2f865c2375e12161a066acdc3656b816",
+      "size": 141635727,
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/xsVHrAsY/Cobblemon-neoforge-1.8.4%2B1.21.1.jar",
+      "source": "modrinth"
+    },
+    {
+      "name": "Kotlin for Forge",
+      "filename": "kotlinforforge-5.13.0-all.jar",
+      "md5": "4aa3558b0dde2f035fa5288505093e56",
+      "size": 7364729,
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+      "source": "modrinth"
+    },
+    {
+      "name": "Cobblemon: Mega Showdown",
+      "filename": "mega_showdown-neoforge-1.4+1.8.4+1.21.1-release.jar",
+      "md5": "33cb813194a2610b805d2928bafd9cac",
+      "size": 20325766,
+      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/w1eAR0kY/mega_showdown-neoforge-1.4%2B1.8.4%2B1.21.1-release.jar",
+      "source": "modrinth"
+    },
+    {
+      "name": "oωo (owo-lib)",
+      "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "md5": "7f32dc03afe6f49fe8e08c99c3050d9d",
+      "size": 1223197,
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "source": "modrinth"
+    }
+  ]
+}
