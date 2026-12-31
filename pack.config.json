@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
-  "serverAddress": "localhost:25565",
+  "serverAddress": "61.101.46.173",
   "autoconnect": false,
   "ramRecommendedMB": 4096,
   "ramMinimumMB": 2048,
