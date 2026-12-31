@@ -11,7 +11,7 @@
       "address": "61.101.46.173",
       "minecraftVersion": "1.21.1",
       "javaOptions": {
-        "supported": ">=21.x",
+        "supported": "21.x",
         "suggestedMajor": 21,
         "distribution": "TEMURIN",
         "ram": {
