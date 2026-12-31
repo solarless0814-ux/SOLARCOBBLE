@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobble-1.0-SNAPSHOT.jar"
-hash = "f19319dd70e13775bcda82260b81b2fbe628d961a1df475abc9abf879bd62eab"
+hash = "f75e4dfb432d4e5f616814ac8a47b88f131c7e83ef2be01b05904b0a72c450da"
 
 [[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
