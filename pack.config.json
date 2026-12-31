@@ -6,7 +6,7 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "serverAddress": "61.101.46.173",
-  "autoconnect": false,
+  "autoconnect": true,
   "ramRecommendedMB": 4096,
   "ramMinimumMB": 2048,
   "sourceModsDir": "C:\\Users\\hanby\\AppData\\Roaming\\.minecraft\\mods",
