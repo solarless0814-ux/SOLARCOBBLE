@@ -71,8 +71,8 @@
           "name": "cobble-1.0-SNAPSHOT",
           "type": "File",
           "artifact": {
-            "size": 2152753,
-            "MD5": "c4cb37bae08ad5ec8fafd38f419c3b30",
+            "size": 2153629,
+            "MD5": "a8ea1e7278725b3dacc3b53bfcab05f5",
             "url": "https://raw.githubusercontent.com/solarless0814-ux/SOLARCOBBLE/main/mods/cobble-1.0-SNAPSHOT.jar",
             "path": "mods/cobble-1.0-SNAPSHOT.jar"
           }
