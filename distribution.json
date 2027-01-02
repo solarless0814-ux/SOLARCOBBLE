@@ -144,6 +144,17 @@
           }
         },
         {
+          "id": "modrinth-xaeros-minimap",
+          "name": "Xaero's Minimap",
+          "type": "File",
+          "artifact": {
+            "size": 2186351,
+            "MD5": "df7a17ba8e9140f9db5a9225a4de2ae6",
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+            "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+          }
+        },
+        {
           "id": "modrinth-xaeros-world-map",
           "name": "Xaero's World Map",
           "type": "File",
