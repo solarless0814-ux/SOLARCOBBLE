@@ -29,7 +29,9 @@
     "modmenu"
   ],
   "serverKeepModPatterns": [
-    "chunky"
+    "chunky",
+    "ferritecore",
+    "modernfix"
   ],
   "awsServer": {
     "enabled": true,
